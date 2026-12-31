@@ -1,0 +1,6 @@
+{
+  "name": "TAHSIN BATTLE ROYALE",
+  "description": "A playable 3D mobile battle royale game on a tropical island with weapons, vehicles, AI bots, shrinking safe zone, and tactical touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
